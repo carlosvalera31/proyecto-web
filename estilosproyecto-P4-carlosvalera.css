@@ -1,0 +1,239 @@
+/*Selector general de toda la página*/
+*{
+  color:#FFF5F9;
+}
+
+/*Selector para los estilos del body*/
+body {
+  margin: 0;
+  padding: 60px 8%;
+  background-image: url("https://user63995.na.imgto.link/public/20261130/29c8beca16900c2f689b7d13-3894542f-566d-4569-93e5-9315dc0bba4b.avif?__imgto_raw=1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #080808;
+  background-attachment: fixed;
+}
+
+/*Selector para los estilos de los párrafos*/
+p {
+  width: 100%;
+  max-width: 1100px;
+  margin: 25px auto;
+  font-family: "Playfair Display", serif;
+  line-height: 1.8;
+  text-align: justify;
+  font-size: 150%;
+}
+
+/*EStilos del título principal de la web*/
+.tituloprincipal {
+  font-family: "Ballet";
+  position: relative;
+  font-size: 150px;
+  font-weight: 300;
+  text-align: center;
+  color: #D85B61;
+  margin-bottom: 5px;
+  text-shadow:
+  0 0 5px #D85B61,
+  0 0 15px #D85B6166;
+}
+
+/*Estilos de los encabezados de nivel 2 de la web*/
+h2{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size:50px;
+  text-align:auto;
+  text-align: center;
+  text-transform:uppercase;
+  color:#D85B61;
+  text-shadow: #8D0022 0 30px 10px;
+  text-decoration: underline #EA7177 1px;
+}
+
+/*Estilo para los encabezados de nivel 3 de la web*/
+h3{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;;
+  font-style: normal;
+  font-size:30px;
+  text-transform:uppercase;
+  color: #F5B6B0;
+  text-align: center;
+}
+
+/*Estilo para los encabezados de nivel 4 de la web*/
+h4{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-size:25px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#F29A91;
+}
+
+/*Estilo para todos los elementos dentro del índice*/
+#indice {
+  max-width: 850px;
+  margin: 50px auto;
+  text-align: left;
+}
+
+#indice ul {
+  list-style-type: none;
+  padding-left: 25px;
+}
+
+#indice li {
+  margin: 15px 0;
+}
+
+#indice h3 {
+  font-size: 170%;
+  margin: 10px 0;
+  text-decoration: underline;
+  text-decoration-color: #F5B6B0;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease, text-shadow 0.3s ease;
+}
+
+#indice h4 {
+  font-size: 19px;
+  margin: 8px 0;
+  text-decoration: underline;
+  text-decoration-color: #F29A91;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el ratón */
+#indice a {
+  text-decoration: none;
+}
+
+#indice a h3,
+#indice a h4 {
+  transition: all 0.3s ease;
+}
+
+#indice a:hover h3,
+#indice a:hover h4 {
+  color: white;
+  text-decoration-color: white;
+  text-shadow: 0 0 8px #D85B61;
+  transform: scale(5px);
+}
+
+/*Estilo para los elementos figure donde se encuentran imágenes*/
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 4px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+figure img:hover {
+  transform: scale(1.025);
+  box-shadow: 0 0 20px #D85B6155;
+}
+
+/* Estilos del saludo */
+#saludo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 30px auto;
+}
+
+/* Título del saludo */
+#saludo h1 {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 400;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #F5B6B0;
+  text-align: center;
+}
+
+/* Campo de texto */
+#saludo input {
+  color: black;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* Botón */
+#saludo button {
+  color: #D85B69;
+  background-color: #F5B6B0;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Mensaje */
+#saludo p {
+  text-align: center;
+}
+
+#saludo button {
+  color: #D85B69;
+  background-color: #F5B6B0;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+#saludo button:hover {
+  color: #FFD1DE;
+  background-color: #731C33;
+  box-shadow: 0 0 10px #D85B61,
+              0 0 20px #D85B61,
+              0 0 30px #D85B6166;
+  transform: scale(1.05);
+}
+
+/* Estilos del temporizador */
+#cuadroTemporizador {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 200px;
+  padding: 15px;
+  background-color: #731C33;
+  border: 2px solid #D85B61;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px #D85B61;
+}
+
+/* Título del temporizador */
+#cuadroTemporizador h3 {
+  font-size: 16px;
+  margin: 5px;
+}
+
+/* Segundos */
+#cuadroTemporizador p {
+  font-size: 18px;
+  text-align: center;
+  margin: 5px;
+}
+
+/* Efecto al pasar el ratón */
+#cuadroTemporizador:hover {
+  background-color: #4D1023;
+  box-shadow: 0 0 15px #D85B61,
+              0 0 25px #D85B61;
+  transition: all 0.3s ease;
+}
